@@ -630,6 +630,7 @@
 - **[EPOCH Converter](https://www.epochconverter.com/)**: converts Unix timestamps to and from human-readable dates
 - **[`grep` (Global Regular Expression Print)](https://www.gnu.org/software/grep/manual/grep.html)**: a command-line utility that searches text for matching patterns
 - **[JSON to CSV](https://csvjson.com/json2csv)**: converts JSON data into CSV for spreadsheet analysis
+- **[KQL (Kusto Query Language)](https://github.com/microsoft/kusto-query-language)**: Microsoft’s query language for searching logs in Sentinel, Defender XDR, and Azure Data Explorer
 - **[Microsoft Excel](https://support.microsoft.com/en-us/excel/)**: a spreadsheet tool for filtering, organizing, and analyzing exported log data
 - **[Online List Tools](https://onlinelisttools.com/)**: browser-based utilities for sorting, deduplicating, and transforming lists
 - **[Python](https://docs.python.org/3/)**: a scripting language for parsing and analyzing large or complex log files
