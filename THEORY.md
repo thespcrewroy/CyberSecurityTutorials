@@ -224,6 +224,7 @@
 
 ## Network Traffic Analysis
 - **Bluetooth**: short-range wireless communication protocol
+- **Bot Management**: detecting and blocking automated traffic using fingerprints, behavior, and challenges
 - **DNS (Domain Name System)**: translates domain names into IP addresses
 - **Encapsulation**: wrapping data with protocol headers for transport
 - **Ethernet:** traditional technology for connecting devices in a wired LAN or WAN
@@ -259,6 +260,7 @@
     - **Internet Layer:** logical addressing and packet routing accross different networks using IP
     - **Network Accesss Layer:** m*Manages the physical transmission of data bits over local hardware
 - **Subnet (Sub Network):** logical subdivision of an IP network
+- **TLS Fingerprinting (JA3/JA4)**: identifying a client by the details of its TLS handshake, as JA3 and JA4 hashes do
 - **Torrents**: peer-to-peer file distribution using BitTorrent protocol
 - **VoIP (Voice over Internet Protocol)**: transmits voice communications over IP networks
     - **SIP (Session Initiation Protocol)**: establishes, manages, and terminates voice or video sessions

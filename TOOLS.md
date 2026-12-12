@@ -115,6 +115,7 @@
     - **[Stormspotter](https://github.com/Azure/Stormspotter)**: graph-based Azure reconnaissance platform that maps cloud attack paths
     - **[Subfinder](https://github.com/projectdiscovery/subfinder)**: fast passive subdomain discovery utility that aggregates results from many curated OSINT
 - **[Cloudflare](https://developers.cloudflare.com/fundamentals/security/)**: a cloud platform providing CDN, DNS, DDoS protection, and web security services
+    - **[Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/)**: Cloudflare's free CAPTCHA alternative that verifies visitors without puzzles
 - **Containerization**
     - **[Bottlerocket](https://bottlerocket.dev/)**: a minimal, security-focused Linux operating system built by AWS for running containers
     - **Container Orchestration**

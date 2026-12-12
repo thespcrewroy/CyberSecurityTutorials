@@ -93,6 +93,10 @@
     - **[Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overview)**: Microsoft’s cloud-native SIEM and security orchestration platform
 
 ## Network Traffic Analysis
+- **Bot Management**
+    - **[Akamai Bot Manager](https://techdocs.akamai.com/bot-manager/docs)**: Akamai's service that detects and manages bot traffic to websites and APIs
+    - **[DataDome](https://docs.datadome.co/)**: real-time bot and online fraud protection for websites, apps, and APIs
+    - **[HUMAN Security (formerly PerimeterX)](https://docs.humansecurity.com/)**: a bot mitigation and fraud protection platform
 - **[Darktrace](https://www.darktrace.com/)**: an AI-driven security platform that detects anomalous behavior across networks and other environments
 - **DNS (Domain Name System)**
     - **[BlueCat Address Manager (formerly Proteus)](https://bluecatnetworks.com/)**: a centralized IP management platform for administering DNS, DHCP, and IP
