@@ -663,6 +663,7 @@
 - **[DynamiteLab](https://lab.dynamite.ai/)**: a free online environment for analyzing PCAPs with Zeek and Suricata
 - **[Ettercap](https://www.ettercap-project.org/)**: a tool for analyzing and testing network communications
 - **Firewalls**
+    - **[LuLu](https://github.com/objective-see/LuLu)**: Patrick Wardle's free, open-source macOS firewall that blocks unknown outbound connections
     - **[pfSense](https://docs.netgate.com/pfsense/en/latest/)**: an open-source firewall and router platform based on FreeBSD
     - **[Windows Firewall](https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/)**: a host-based firewall built into Windows that filters incoming and outgoing network traffic
 - **[Impacket](https://github.com/fortra/impacket)**: a Python collection for interacting with Windows network protocols
@@ -1463,6 +1464,7 @@
 - **Virtualization**
     - **Hypervisors**
         - **[QEMU](https://www.qemu.org/docs/master/)**: an open-source tool for machine emulation and virtualization
+        - **[UTM](https://docs.getutm.app/)**: a free, open-source app for running virtual machines on macOS and iOS, built on QEMU
         - **[VirtualBox](https://www.virtualbox.org/manual/)**: Oracle’s free, cross-platform desktop hypervisor
         - **[VMware](https://www.vmware.com/)**: a family of commercial virtualization and cloud-computing products
         - **[Xen](https://xenproject.org/)**: an open-source type-1 hypervisor for running isolated virtual machines
