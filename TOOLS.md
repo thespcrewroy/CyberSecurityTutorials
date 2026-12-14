@@ -1081,6 +1081,7 @@
     - **[utrace](https://en.utrace.de/)**: IP geolocation and reverse DNS lookup tool with network traceroute visualization
 - **[Maltego](https://docs.maltego.com/)**: a graphical platform for mapping relationships between public information
 - **Media Verification**
+    - **[Content Credentials Verify](https://contentcredentials.org/verify)**: reads C2PA content credentials to show how an image or video was made and edited
     - **[DeepFake-Detect](https://github.com/dessa-oss/DeepFake-Detection)**: open-source deepfake detection project built with PyTorch and ResNet18
     - **[DeepfakeBench](https://github.com/SCLBD/DeepfakeBench)**: benchmark framework for deepfake detection with multiple datasets
     - **[DeepSafe](https://github.com/siddharthksah/DeepSafe)**: containerized deepfake detection suite combining multiple models with both web
@@ -1091,6 +1092,7 @@
     - **[SciCheck](https://factcheck.org/scicheck/)**: FactCheck.org section dedicated to scientific and health misinformation analysis
     - **[Snopes](https://www.snopes.com/)**: long-running debunking site covering rumors, hoaxes, and viral misinformation claims
     - **[Stop Fake Tools](http://www.stopfake.org/)**: Ukrainian anti-disinformation initiative publishing fact-checks, analysis
+    - **[SynthID Detector](https://deepmind.google/models/synthid/)**: Google DeepMind's checker for SynthID watermarks in AI-generated images, video, audio, and text
     - **[TruthScan Deepfake Detector](https://truthscan.com/)**: cloud-based deepfake detection platform offering forensic analysis
     - **[Verification Handbook](https://verificationhandbook.com/)**: reference handbook for journalists covering verification methodologies for digital investigations
 - **OSINT Automation**

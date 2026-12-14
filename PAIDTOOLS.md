@@ -32,6 +32,7 @@
 - **DevSecOps**
     - **CI/CD Security**
         - **[JFrog AppTrust](https://jfrog.com/apptrust/)**: enforcing release policies, tracking artifact integrity, and collecting compliance evidence
+- **[Orca Security](https://docs.orca.security/)**: agentless cloud security platform for risks, attack paths, CVEs, and compliance posture
 - **Secrets Management**
     - **[AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/)**: stores and rotates AWS credentials and secrets
     - **[Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/)**: Azure’s service for storing secrets, keys, and certificates
@@ -50,6 +51,7 @@
 ## Defensive Security (Blue Team)
 - **Access Control**
     - **[CyberArk](https://docs.cyberark.com/)**: an identity-security platform specializing in privileged-access management
+    - **[PingOne](https://docs.pingidentity.com/pingone/)**: Ping Identity's cloud IAM platform for SSO, MFA, and workforce and customer identity
     - **[SailPoint](https://documentation.sailpoint.com/)**: an identity-governance platform for managing access, permissions, and identity lifecycles
     - **[ThreatLocker](https://www.threatlocker.com/)**: an endpoint security platform providing application allowlisting and least-privilege controls
 - **Asset Management**
@@ -79,7 +81,12 @@
         - **[Google Threat Intelligence](https://cloud.google.com/security/products/threat-intelligence)**: combines threat intelligence from Google, Mandiant, and VirusTotal
         - **[Mandiant](https://cloud.google.com/security/mandiant)**: provides threat intelligence, incident response, and managed defense services
         - **[ReversingLabs Spectra Analyze](https://docs.reversinglabs.com/SpectraAnalyze/)**: a malware-analysis and threat-intelligence platform
+    - **[SentinelOne Singularity](https://www.sentinelone.com/platform/)**: AI-powered EDR and XDR platform protecting endpoints, cloud workloads, and identities
+        - **[Purple AI](https://www.sentinelone.com/platform/purple/)**: SentinelOne's AI security analyst for hunting and investigating threats in plain English
 - **Vulnerability Management**
+    - **ASPM (Application Security Posture Management)**
+        - **[Cortex Cloud AppSec](https://www.paloaltonetworks.com/cortex/cloud/application-security)**: Palo Alto Networks' SAST, SCA, secrets, and supply chain scanning with ASPM
+    - **[Endor Labs](https://docs.endorlabs.com/)**: finds and prioritizes reachable vulnerabilities in open-source dependencies and code
     - **[Qualys VMDR](https://docs.qualys.com/en/vm/latest/)**: Qualys' vulnerability management, detection, and response platform
 
 ## Forensics
@@ -89,6 +96,7 @@
 ## Log Analysis
 - **SIEM (Security Information and Event Management)**
     - **[Datadog Cloud SIEM](https://docs.datadoghq.com/security/cloud_siem/)**: a cloud-native platform for detecting and investigating threats using security telemetry
+    - **[Exabeam New-Scale](https://docs.exabeam.com/)**: AI-driven SIEM and UEBA platform for threat detection, investigation, and response
     - **[Google SecOps (formerly Chronicle)](https://docs.cloud.google.com/chronicle/docs/overview)**: Google’s cloud-native SIEM and SOAR platform
     - **[Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/overview)**: Microsoft’s cloud-native SIEM and security orchestration platform
 
