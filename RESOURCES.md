@@ -372,6 +372,7 @@
 - [Security Operations 101](https://academy.tcm-sec.com/p/security-operations-soc-101): TCM Security’s course on working as a SOC analyst
 - [Setting Up a Kali VM (NCL)](https://streamyard.com/watch/ryedygVVJxzF): a National Cyber League walkthrough of building a Kali virtual machine
 - [SharkBytes Podcast](https://sharkbytes.transistor.fm/): a podcast about packet analysis and Wireshark
+- [Sir Hiira’s Blog](https://ah11r.github.io/): a security analyst’s BTLO write-ups and notes on Windows event logs, GPOs, and SOC labs
 - [Smart Questions](https://www.catb.org/esr/faqs/smart-questions.html): Eric S. Raymond’s foundational guide to asking technical questions well
 - [SPL (Search Processing Language)](https://ahwd1.github.io/Splunk-SPL-Cheatsheet/splunk_cheetsheet.html): Splunk’s query language resource
 - [Splunk Education](https://www.splunk.com/en_us/training/free-courses/overview.html): free training of Splunk for students
